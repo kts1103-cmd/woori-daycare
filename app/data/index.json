@@ -1,5 +1,5 @@
 {
- "basis": "2026-12-31",
+ "basis": "2027-01-01",
  "extendedBasis": "2024",
  "source": "어린이집정보공개포털 어린이집 기본정보 (data.go.kr 15083298, 이용허락범위 제한 없음)",
  "sidos": [
@@ -16,7 +16,7 @@
   {
    "sido": "경상남도",
    "file": "sido_02.json",
-   "count": 1496
+   "count": 1497
   },
   {
    "sido": "경상북도",
@@ -26,7 +26,7 @@
   {
    "sido": "대구광역시",
    "file": "sido_04.json",
-   "count": 962
+   "count": 963
   },
   {
    "sido": "대전광역시",
@@ -36,12 +36,12 @@
   {
    "sido": "부산광역시",
    "file": "sido_06.json",
-   "count": 1224
+   "count": 1223
   },
   {
    "sido": "서울특별시",
    "file": "sido_07.json",
-   "count": 3867
+   "count": 3868
   },
   {
    "sido": "세종특별자치시",
@@ -76,12 +76,12 @@
   {
    "sido": "충청남도",
    "file": "sido_14.json",
-   "count": 1201
+   "count": 1202
   },
   {
    "sido": "충청북도",
    "file": "sido_15.json",
-   "count": 801
+   "count": 800
   }
  ]
 }
